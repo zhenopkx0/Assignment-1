@@ -3,6 +3,14 @@
   "version": "0.0.0",
   "private": true,
   "description": "",
+  "homepage": "https://github.com/zhenopkx0/Assignment-1#readme",
+  "bugs": {
+    "url": "https://github.com/zhenopkx0/Assignment-1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhenopkx0/Assignment-1.git"
+  },
   "license": "ISC",
   "author": "zhenopkx0",
   "type": "module",
@@ -18,6 +26,7 @@
     "fsevents": "^2.3.3",
     "lightningcss": "^1.31.1",
     "lightningcss-darwin-arm64": "^1.31.1",
+    "lodash": "^4.17.23",
     "nanoid": "^3.3.11",
     "picocolors": "^1.1.1",
     "picomatch": "^4.0.3",
